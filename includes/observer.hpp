@@ -4,7 +4,7 @@ class NPC;
 
 class IFightObserver {
 public:
-  virtual ~IFightObserver() = default;
+    virtual ~IFightObserver() = default;
 };
 
 class TextObserver : public IFightObserver {};
